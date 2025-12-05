@@ -1,0 +1,150 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0f24, #141e30, #243b55);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        /* Navbar */
+        nav {
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            z-index: 100;
+        }
+
+        nav h2 {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ffc947;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* About Section */
+        .container {
+            margin-top: 140px;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 70%;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 40px rgba(0, 234, 255, 0.25);
+            animation: slideUp 1.2s ease-out;
+            transform: perspective(700px) rotateX(4deg);
+        }
+
+        @keyframes slideUp {
+            0% { transform: perspective(700px) rotateX(30deg) translateY(60px); opacity: 0; }
+            100% { transform: perspective(700px) rotateX(4deg) translateY(0); opacity: 1; }
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            font-weight: 700;
+            color: #00eaff;
+            text-shadow: 0 0 12px #00eaff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 20px;
+            color: #ddd;
+            margin-top: 10px;
+        }
+
+        .highlight {
+            color: #ffc947;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>MySite</h2>
+        <ul>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <div class="container">
+        <div class="card">
+            <h1>About Us</h1>
+
+            <p>
+                Welcome to <span class="highlight">MySite</span> — a platform designed with passion, creativity, 
+                and the goal of building visually stunning and user-friendly interfaces.
+            </p>
+
+            <p>
+                Our mission is to deliver <span class="highlight">modern</span>, 
+                <span class="highlight">clean</span>, and 
+                <span class="highlight">smooth 3D animated UI experiences</span> 
+                that users enjoy interacting with.
+            </p>
+
+            <p>
+                We focus on blending design and functionality so your web applications feel 
+                responsive, polished, and professional.
+            </p>
+
+            <p>
+                Thank you for visiting. We hope you enjoy using our platform as much as we enjoyed building it.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0f24, #141e30, #243b55);
+            height: 100vh;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        nav {
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            z-index: 100;
+        }
+
+        nav h2 {
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ffc947;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: 0.3s;
+            padding: 8px 16px;
+            border-radius: 8px;
+        }
+
+        nav ul li a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+            backdrop-filter: blur(6px);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        /* 3D Text Animation */
+        .hero h1 {
+            font-size: 70px;
+            font-weight: 700;
+            color: #fff;
+            text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+            transform: perspective(500px) rotateX(10deg);
+            animation: float 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes float {
+            0% { transform: perspective(500px) translateY(0) rotateX(10deg); }
+            100% { transform: perspective(500px) translateY(-15px) rotateX(0deg); }
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 22px;
+            color: #ddd;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        /* 3D Button */
+        .btn {
+            margin-top: 35px;
+            padding: 14px 35px;
+            background: #00eaff;
+            color: #000;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0, 234, 255, 0.4);
+            transform: perspective(500px) translateZ(20px);
+        }
+
+        .btn:hover {
+            transform: perspective(500px) translateZ(40px);
+            box-shadow: 0 15px 30px rgba(0, 234, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>MySite</h2>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="about/">About</a></li>
+            <li><a href="contact/">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>A modern and visually stunning UI template designed with 3D animations, smooth gradients, and an elegant navbar.</p>
+        <a href="#" class="btn">Explore</a>
+    </div>
+
+</body>
+</html>
